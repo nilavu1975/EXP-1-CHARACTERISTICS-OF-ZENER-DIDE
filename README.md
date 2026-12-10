@@ -69,3 +69,4 @@ OUTPUT WAVEFORM:
 
 Result
 Thus the Zener diode characteristics were studied.
+[Ed-exp1.pdf](https://github.com/user-attachments/files/36142756/Ed-exp1.pdf)
